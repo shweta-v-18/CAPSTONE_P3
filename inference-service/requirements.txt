@@ -1,0 +1,20 @@
+# Backend framework
+fastapi==0.104.1
+uvicorn==0.24.0
+
+# PyTorch ecosystem (already installed)
+torch==2.6.0
+torchvision==0.21.0
+
+# Scientific libraries (compatible with newer numpy)
+scipy>=1.11.4
+matplotlib>=3.4
+SimpleITK>=2.2.1
+nibabel>=4.0
+
+# File uploads
+python-multipart==0.0.6
+
+# Additional dependencies
+scikit-image>=0.21.0
+pandas>=2.0.3
